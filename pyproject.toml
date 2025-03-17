@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aadhaar-number-validator-python"
+version = "0.1.0"
+description = "Check an Indian Aadhaar number for the right length, a valid first digit and the Verhoeff checksum. Offline, no dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["aadhaar", "verhoeff", "id-verification", "india", "kyc", "checksum", "validation"]
+
+[project.scripts]
+aadhaar = "aadhaar.__main__:main"
+
+[tool.setuptools]
+packages = ["aadhaar"]
